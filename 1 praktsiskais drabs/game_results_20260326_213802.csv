@@ -1,0 +1,21 @@
+timestamp,start_n,raw_score,bank,final_score,winner,algorithm,depth,starter
+2026-03-26T21:30:27,46620,0,1,-1,AI (2. spēlētājs),alphabeta,6,human
+2026-03-26T21:30:49,47700,-5,4,-1,AI (2. spēlētājs),alphabeta,6,human
+2026-03-26T21:35:35,40320,6,1,5,AI (2. spēlētājs),alphabeta,3,human
+2026-03-26T21:35:46,49380,-1,0,-1,AI (2. spēlētājs),alphabeta,12,ai
+2026-03-26T21:35:53,45060,-1,0,-1,AI (2. spēlētājs),alphabeta,3,ai
+2026-03-26T21:36:01,45480,3,0,3,AI (2. spēlētājs),alphabeta,6,ai
+2026-03-26T21:36:09,44940,-3,2,-1,AI (2. spēlētājs),alphabeta,4,human
+2026-03-26T21:36:14,48120,3,2,5,AI (2. spēlētājs),alphabeta,4,human
+2026-03-26T21:36:25,48120,3,0,3,AI (2. spēlētājs),alphabeta,5,ai
+2026-03-26T21:36:33,48300,2,1,1,AI (2. spēlētājs),alphabeta,5,human
+2026-03-26T21:37:14,42720,4,1,3,AI (2. spēlētājs),minimax,5,human
+2026-03-26T21:37:18,44340,-1,2,1,AI (2. spēlētājs),minimax,5,human
+2026-03-26T21:37:23,47700,-1,4,3,AI (2. spēlētājs),minimax,5,human
+2026-03-26T21:37:27,49080,3,2,5,AI (2. spēlētājs),minimax,5,human
+2026-03-26T21:37:31,41820,1,0,1,AI (2. spēlētājs),minimax,5,human
+2026-03-26T21:37:40,41820,1,0,1,AI (2. spēlētājs),minimax,4,ai
+2026-03-26T21:37:44,44520,3,0,3,AI (2. spēlētājs),minimax,4,ai
+2026-03-26T21:37:47,46920,3,0,3,AI (2. spēlētājs),minimax,4,ai
+2026-03-26T21:37:51,48300,-2,3,-5,AI (2. spēlētājs),minimax,4,ai
+2026-03-26T21:37:55,48600,8,7,1,AI (2. spēlētājs),minimax,4,ai
